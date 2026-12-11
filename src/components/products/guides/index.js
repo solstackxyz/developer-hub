@@ -98,7 +98,7 @@ export const guides = {
               title: 'Airdrop SOL for Development',
               href: '/solana/airdrop-sol-for-development',
               created: '02-04-2026',
-              updated: null,
+              updated: '12-11-2026',
             },
             {
               title: 'Working with Devnet and Testnet',

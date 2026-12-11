@@ -4,7 +4,7 @@ metaTitle: Airdrop SOL for Development | Devnet Airdrops & Faucets Guide
 description: Learn how to get free SOL for development using airdrops, faucets, and other methods on Solana devnet.
 # remember to update dates also in /components/products/guides/index.js
 created: '02-04-2026'
-updated: null
+updated: '12-11-2026'
 ---
 
 A complete guide to obtaining SOL for development and testing on Solana devnet networks. {% .lead %}
@@ -35,9 +35,13 @@ Solana provides free test networks for development:
 SOL on devnet and testnet is free and has no monetary value. Never pay anyone for test SOL. It's always free.
 {% /callout %}
 
-## Method 1: CLI Airdrop (Fastest)
+## Method 1: CLI Airdrop
 
-The quickest way to get devnet SOL is through the Solana CLI.
+{% callout title="The public RPC faucet is closed" type="warning" %}
+`solana airdrop` against the public endpoints (`api.devnet.solana.com` and `api.testnet.solana.com`) no longer sends SOL. The RPC answers every request with `410: The RPC faucet is closed on this cluster. Request test SOL at https://faucet.solana.com`. The commands below still work on a local validator (Method 3) and on RPC providers that run their own faucet. For public devnet, use a web faucet (Method 2).
+{% /callout %}
+
+The Solana CLI can request an airdrop from the RPC endpoint it is configured to use.
 
 ### Using Solana CLI
 
@@ -83,18 +87,25 @@ mplx toolbox sol-balance
 
 ## Method 2: Web Faucets
 
-When CLI airdrops are rate-limited, web faucets provide an alternative.
+Web faucets send SOL from their own wallets, so they keep working while the public RPC faucet is closed.
 
 ### Popular Faucets
 
-**Sol Faucet** - https://solfaucet.com
+**Solana Faucet** - https://faucet.solana.com
+- Official faucet, run by the Solana Foundation
 - Devnet and testnet support
-- No account required
-- Up to 2 SOL per request
+- 2 requests every 8 hours, higher limit with GitHub sign-in
 
 **QuickNode Faucet** - https://faucet.quicknode.com/solana/devnet
 - Reliable availability
 - Multiple networks supported
+
+**Solstack Faucet** - https://solstack.xyz/tools/solana-devnet-faucet
+- Devnet only
+- No account required; each social task (follow, like, etc.) adds 0.25 SOL
+- Up to 2.5 SOL every 12 hours
+
+The [Solana devnet SOL guide](https://solana.com/developers/cookbook/development/airdrops-and-faucets) keeps a longer list.
 
 ### Using a Faucet
 
@@ -150,7 +161,7 @@ This is useful for:
 
 ### "Airdrop request failed"
 
-**Cause**: Rate limiting or network issues.
+**Cause**: On the public devnet and testnet endpoints, the RPC faucet is closed (error 410), so the request always fails there. On other endpoints, rate limiting or network issues.
 
 **Solutions**:
 ```bash
@@ -217,7 +228,7 @@ solana balance
 
 ### Why did my airdrop fail?
 
-Most likely rate limiting. Wait a few minutes and try again, or use a web faucet.
+If you used the public devnet or testnet endpoint, the RPC faucet there is closed and returns error 410. Use a web faucet or a local validator. On other endpoints, the usual cause is rate limiting: wait a few minutes and try again.
 
 ### How much SOL do I need for testing?
 
