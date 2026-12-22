@@ -152,7 +152,7 @@ Signature: 4qYFoD8GN6TZLDjLsqyyt6mhjYEjwKF36LJCDLtL88nTD3y3bFzXmVFHP6Nczf5Dn4Gnm
 
 {% callout type="warning" %}
 
-The `solana airdrop` command is sometimes unreliable. If the command doesn't work, you can use the airdrop tool at https://solfaucet.com.
+The `solana airdrop` command is sometimes unreliable. If the command doesn't work, you can use the airdrop tool at https://faucet.solana.com.
 
 {% /callout %}
 

@@ -152,7 +152,7 @@ Signature: 4qYFoD8GN6TZLDjLsqyyt6mhjYEjwKF36LJCDLtL88nTD3y3bFzXmVFHP6Nczf5Dn4Gnm
 
 {% callout type="warning" %}
 
-`solana airdrop` 命令有时不可靠。如果命令不起作用,您可以使用 https://solfaucet.com 上的空投工具。
+`solana airdrop` 命令有时不可靠。如果命令不起作用,您可以使用 https://faucet.solana.com 上的空投工具。
 
 {% /callout %}
 

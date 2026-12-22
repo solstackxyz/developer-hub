@@ -152,7 +152,7 @@ Signature: 4qYFoD8GN6TZLDjLsqyyt6mhjYEjwKF36LJCDLtL88nTD3y3bFzXmVFHP6Nczf5Dn4Gnm
 
 {% callout type="warning" %}
 
-`solana airdrop`コマンドは時々信頼性がありません。コマンドが機能しない場合は、https://solfaucet.comのエアドロップツールを使用できます。
+`solana airdrop`コマンドは時々信頼性がありません。コマンドが機能しない場合は、https://faucet.solana.comのエアドロップツールを使用できます。
 
 {% /callout %}
 
